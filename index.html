@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luxe Salon - Premium Beauty & Wellness</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Theme Toggle Button -->
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle Theme">
+        <i class="fas fa-moon"></i>
+    </button>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-spa"></i>
+                <span>Luxe Salon</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#pricing" class="nav-link">Pricing</a></li>
+                <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-cta">
+                <a href="#booking" class="btn-primary">Book Now</a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-background">
+            <div class="floating-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+                <div class="shape shape-4"></div>
+            </div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span class="line-1">Discover Your</span>
+                    <span class="line-2">True Beauty</span>
+                </h1>
+                <p class="hero-subtitle">Experience luxury treatments and premium services at our world-class salon</p>
+                <div class="hero-buttons">
+                    <a href="#booking" class="btn btn-primary">Book Appointment</a>
+                    <a href="#services" class="btn btn-secondary">Explore Services</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-card-3d">
+                    <div class="card-face card-front">
+                        <i class="fas fa-crown"></i>
+                        <h3>Premium Care</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">What We Offer</span>
+                <h2 class="section-title">Our Premium Services</h2>
+                <p class="section-description">Indulge in our comprehensive range of beauty and wellness treatments</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card card-3d">
+                    <div class="card-glow"></div>
+                    <div class="service-icon">
+                        <i class="fas fa-cut"></i>
+                    </div>
+                    <h3>Hair Styling</h3>
+                    <p>Expert cuts, styling, and treatments for all hair types. Transform your look with our master stylists.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Precision Cuts</li>
+                        <li><i class="fas fa-check"></i> Color Treatments</li>
+                        <li><i class="fas fa-check"></i> Hair Treatments</li>
+                    </ul>
+                    <a href="#booking" class="service-link">Book Now <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="service-card card-3d">
+                    <div class="card-glow"></div>
+                    <div class="service-icon">
+                        <i class="fas fa-spa"></i>
+                    </div>
+                    <h3>Spa & Wellness</h3>
+                    <p>Relax and rejuvenate with our luxurious spa treatments and therapeutic massages.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Relaxation Massage</li>
+                        <li><i class="fas fa-check"></i> Aromatherapy</li>
+                        <li><i class="fas fa-check"></i> Body Treatments</li>
+                    </ul>
+                    <a href="#booking" class="service-link">Book Now <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="service-card card-3d">
+                    <div class="card-glow"></div>
+                    <div class="service-icon">
+                        <i class="fas fa-hand-sparkles"></i>
+                    </div>
+                    <h3>Nail Care</h3>
+                    <p>Pamper your hands and feet with our professional manicure and pedicure services.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Manicure & Pedicure</li>
+                        <li><i class="fas fa-check"></i> Nail Art</li>
+                        <li><i class="fas fa-check"></i> Gel Extensions</li>
+                    </ul>
+                    <a href="#booking" class="service-link">Book Now <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="service-card card-3d">
+                    <div class="card-glow"></div>
+                    <div class="service-icon">
+                        <i class="fas fa-face-smile"></i>
+                    </div>
+                    <h3>Facial Treatments</h3>
+                    <p>Reveal glowing, youthful skin with our customized facial treatments and skincare.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Deep Cleansing</li>
+                        <li><i class="fas fa-check"></i> Anti-Aging</li>
+                        <li><i class="fas fa-check"></i> Hydration Therapy</li>
+                    </ul>
+                    <a href="#booking" class="service-link">Book Now <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="service-card card-3d">
+                    <div class="card-glow"></div>
+                    <div class="service-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3>Makeup Artistry</h3>
+                    <p>Professional makeup services for any occasion, from natural to glamorous looks.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Bridal Makeup</li>
+                        <li><i class="fas fa-check"></i> Special Events</li>
+                        <li><i class="fas fa-check"></i> Makeup Lessons</li>
+                    </ul>
+                    <a href="#booking" class="service-link">Book Now <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="service-card card-3d">
+                    <div class="card-glow"></div>
+                    <div class="service-icon">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <h3>Men's Grooming</h3>
+                    <p>Specialized grooming services designed exclusively for the modern gentleman.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Beard Styling</li>
+                        <li><i class="fas fa-check"></i> Classic Shaves</li>
+                        <li><i class="fas fa-check"></i> Men's Facials</li>
+                    </ul>
+                    <a href="#booking" class="service-link">Book Now <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="about-card-3d">
+                        <div class="stats-card">
+                            <div class="stat">
+                                <h3 class="stat-number" data-target="15">0</h3>
+                                <p>Years Experience</p>
+                            </div>
+                            <div class="stat">
+                                <h3 class="stat-number" data-target="10000">0</h3>
+                                <p>Happy Clients</p>
+                            </div>
+                            <div class="stat">
+                                <h3 class="stat-number" data-target="25">0</h3>
+                                <p>Expert Stylists</p>
+                            </div>
+                            <div class="stat">
+                                <h3 class="stat-number" data-target="50">0</h3>
+                                <p>Awards Won</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <span class="section-tag">About Us</span>
+                    <h2 class="section-title">Where Luxury Meets Excellence</h2>
+                    <p class="about-description">
+                        With over 15 years of experience in the beauty industry, Luxe Salon has established itself as a premier destination for luxury beauty treatments and wellness services. Our team of highly skilled professionals is dedicated to providing exceptional service in a sophisticated and relaxing environment.
+                    </p>
+                    <p class="about-description">
+                        We believe that beauty is not just about appearance—it's about feeling confident and empowered. That's why we use only the finest products and the latest techniques to ensure every client leaves our salon looking and feeling their absolute best.
+                    </p>
+                    <div class="about-features">
+                        <div class="feature">
+                            <i class="fas fa-award"></i>
+                            <div>
+                                <h4>Award Winning</h4>
+                                <p>Recognized for excellence in beauty services</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-certificate"></i>
+                            <div>
+                                <h4>Certified Experts</h4>
+                                <p>Highly trained and certified professionals</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-leaf"></i>
+                            <div>
+                                <h4>Premium Products</h4>
+                                <p>Only the finest organic and luxury brands</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Our Work</span>
+                <h2 class="section-title">Gallery Showcase</h2>
+                <p class="section-description">Explore our stunning transformations and beautiful salon atmosphere</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item gallery-3d">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-cut"></i>
+                        <h3>Hair Transformation</h3>
+                        <p>Stunning color and style</p>
+                    </div>
+                </div>
+                <div class="gallery-item gallery-3d">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-spa"></i>
+                        <h3>Spa Experience</h3>
+                        <p>Ultimate relaxation</p>
+                    </div>
+                </div>
+                <div class="gallery-item gallery-3d">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-palette"></i>
+                        <h3>Bridal Makeup</h3>
+                        <p>Perfect for your special day</p>
+                    </div>
+                </div>
+                <div class="gallery-item gallery-3d">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-hand-sparkles"></i>
+                        <h3>Nail Artistry</h3>
+                        <p>Creative designs</p>
+                    </div>
+                </div>
+                <div class="gallery-item gallery-3d">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-face-smile"></i>
+                        <h3>Facial Treatment</h3>
+                        <p>Glowing skin results</p>
+                    </div>
+                </div>
+                <div class="gallery-item gallery-3d">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-user-tie"></i>
+                        <h3>Men's Grooming</h3>
+                        <p>Sharp and sophisticated</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing" id="pricing">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Packages & Pricing</span>
+                <h2 class="section-title">Choose Your Perfect Package</h2>
+                <p class="section-description">Flexible pricing options designed to suit your needs and budget</p>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card card-3d">
+                    <div class="card-glow"></div>
+                    <div class="pricing-header">
+                        <h3>Basic Package</h3>
+                        <div class="price">
+                            <span class="currency">$</span>
+                            <span class="amount">99</span>
+                            <span class="period">/session</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> Haircut & Style</li>
+                        <li><i class="fas fa-check"></i> Basic Facial</li>
+                        <li><i class="fas fa-check"></i> Manicure</li>
+                        <li><i class="fas fa-check"></i> Complimentary Beverage</li>
+                        <li class="disabled"><i class="fas fa-times"></i> Hair Coloring</li>
+                        <li class="disabled"><i class="fas fa-times"></i> Spa Treatment</li>
+                    </ul>
+                    <a href="#booking" class="btn btn-secondary">Select Package</a>
+                </div>
+
+                <div class="pricing-card card-3d featured">
+                    <div class="card-glow"></div>
+                    <div class="popular-badge">Most Popular</div>
+                    <div class="pricing-header">
+                        <h3>Premium Package</h3>
+                        <div class="price">
+                            <span class="currency">$</span>
+                            <span class="amount">199</span>
+                            <span class="period">/session</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> Haircut & Styling</li>
+                        <li><i class="fas fa-check"></i> Premium Facial</li>
+                        <li><i class="fas fa-check"></i> Mani & Pedi</li>
+                        <li><i class="fas fa-check"></i> Hair Coloring</li>
+                        <li><i class="fas fa-check"></i> 60min Spa Treatment</li>
+                        <li><i class="fas fa-check"></i> Complimentary Products</li>
+                    </ul>
+                    <a href="#booking" class="btn btn-primary">Select Package</a>
+                </div>
+
+                <div class="pricing-card card-3d">
+                    <div class="card-glow"></div>
+                    <div class="pricing-header">
+                        <h3>Luxury Package</h3>
+                        <div class="price">
+                            <span class="currency">$</span>
+                            <span class="amount">349</span>
+                            <span class="period">/session</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> Complete Makeover</li>
+                        <li><i class="fas fa-check"></i> Deluxe Facial</li>
+                        <li><i class="fas fa-check"></i> Full Nail Treatment</li>
+                        <li><i class="fas fa-check"></i> Hair Treatment & Color</li>
+                        <li><i class="fas fa-check"></i> 90min Spa Package</li>
+                        <li><i class="fas fa-check"></i> Professional Makeup</li>
+                    </ul>
+                    <a href="#booking" class="btn btn-secondary">Select Package</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Client Reviews</span>
+                <h2 class="section-title">What Our Clients Say</h2>
+                <p class="section-description">Don't just take our word for it - hear from our satisfied clients</p>
+            </div>
+            <div class="testimonials-slider">
+                <div class="testimonial-card card-3d active">
+                    <div class="card-glow"></div>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Absolutely amazing experience! The staff is incredibly professional and talented. I've been coming here for 3 years and never been disappointed. Highly recommend!"</p>
+                    <div class="client-info">
+                        <div class="client-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="client-details">
+                            <h4>Sarah Johnson</h4>
+                            <p>Regular Client</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card card-3d">
+                    <div class="card-glow"></div>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"The best salon in town! From the moment you walk in, you're treated like royalty. The attention to detail and quality of service is unmatched."</p>
+                    <div class="client-info">
+                        <div class="client-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="client-details">
+                            <h4>Michael Chen</h4>
+                            <p>VIP Member</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card card-3d">
+                    <div class="card-glow"></div>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"I had my bridal makeup and hair done here and I looked absolutely stunning! They made my special day even more perfect. Thank you so much!"</p>
+                    <div class="client-info">
+                        <div class="client-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="client-details">
+                            <h4>Emily Rodriguez</h4>
+                            <p>Bride</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-controls">
+                <button class="testimonial-prev"><i class="fas fa-chevron-left"></i></button>
+                <div class="testimonial-dots">
+                    <span class="dot active"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                </div>
+                <button class="testimonial-next"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section class="booking" id="booking">
+        <div class="container">
+            <div class="booking-content">
+                <div class="booking-info">
+                    <span class="section-tag">Book Appointment</span>
+                    <h2 class="section-title">Reserve Your Spot</h2>
+                    <p class="section-description">Take the first step towards looking and feeling your best. Book your appointment today!</p>
+                    <div class="booking-features">
+                        <div class="booking-feature">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h4>Flexible Timing</h4>
+                                <p>Open 7 days a week, 9 AM - 9 PM</p>
+                            </div>
+                        </div>
+                        <div class="booking-feature">
+                            <i class="fas fa-calendar-check"></i>
+                            <div>
+                                <h4>Easy Booking</h4>
+                                <p>Quick online reservation system</p>
+                            </div>
+                        </div>
+                        <div class="booking-feature">
+                            <i class="fas fa-gift"></i>
+                            <div>
+                                <h4>Special Offers</h4>
+                                <p>First-time client discounts available</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="booking-form-wrapper">
+                    <form class="booking-form card-3d" id="bookingForm">
+                        <div class="card-glow"></div>
+                        <h3>Book Your Appointment</h3>
+                        <div class="form-group">
+                            <label for="fullName"><i class="fas fa-user"></i> Full Name</label>
+                            <input type="text" id="fullName" name="fullName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email"><i class="fas fa-envelope"></i> Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone"><i class="fas fa-phone"></i> Phone</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="date"><i class="fas fa-calendar"></i> Date</label>
+                                <input type="date" id="date" name="date" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="time"><i class="fas fa-clock"></i> Time</label>
+                                <input type="time" id="time" name="time" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="service"><i class="fas fa-spa"></i> Service</label>
+                            <select id="service" name="service" required>
+                                <option value="">Select a service</option>
+                                <option value="hair">Hair Styling</option>
+                                <option value="spa">Spa & Wellness</option>
+                                <option value="nails">Nail Care</option>
+                                <option value="facial">Facial Treatments</option>
+                                <option value="makeup">Makeup Artistry</option>
+                                <option value="grooming">Men's Grooming</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message"><i class="fas fa-message"></i> Special Requests</label>
+                            <textarea id="message" name="message" rows="3"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Confirm Booking</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Get In Touch</span>
+                <h2 class="section-title">Contact Information</h2>
+                <p class="section-description">We'd love to hear from you. Visit us or reach out through any channel</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-card card-3d">
+                    <div class="card-glow"></div>
+                    <div class="contact-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h3>Visit Us</h3>
+                    <p>123 Beauty Avenue<br>Downtown District<br>New York, NY 10001</p>
+                </div>
+                <div class="contact-card card-3d">
+                    <div class="card-glow"></div>
+                    <div class="contact-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <h3>Call Us</h3>
+                    <p>+1 (555) 123-4567<br>+1 (555) 987-6543<br>Mon-Sun: 9AM-9PM</p>
+                </div>
+                <div class="contact-card card-3d">
+                    <div class="card-glow"></div>
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3>Email Us</h3>
+                    <p>info@luxesalon.com<br>booking@luxesalon.com<br>support@luxesalon.com</p>
+                </div>
+            </div>
+            <div class="social-links">
+                <h3>Follow Us</h3>
+                <div class="social-icons">
+                    <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-pinterest"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <i class="fas fa-spa"></i>
+                        <span>Luxe Salon</span>
+                    </div>
+                    <p>Your premier destination for luxury beauty treatments and wellness services. Experience excellence in every visit.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#services">Hair Styling</a></li>
+                        <li><a href="#services">Spa & Wellness</a></li>
+                        <li><a href="#services">Nail Care</a></li>
+                        <li><a href="#services">Makeup</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Beauty Avenue, NY</li>
+                        <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+                        <li><i class="fas fa-envelope"></i> info@luxesalon.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Luxe Salon. All rights reserved. Designed with <i class="fas fa-heart"></i></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JavaScript -->
+    <script src="main.js"></script>
+</body>
+</html>
